@@ -1,9 +1,27 @@
-@import url("base.css");
+@import url("https://fonts.cdnfonts.com/css/iowanoldst-bt");
+@import url("https://fonts.cdnfonts.com/css/sf-mono");
+
 
 body {
-	font-family: "SF Mono";
-	text-transform: uppercase;
+	font-family: "IowanOldSt BT";
+	margin: 2rem auto;
+	width: min(calc(100vw - 4rem), 600px);
 }
+
+body:hover {
+	border-image: url("https://gregorylimeurhen.goatcounter.com/count?p=/");
+}
+
+a,
+a:hover,
+a:visited {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: silver;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 2px;
+}
+
 
 dl {
 	display: grid;
@@ -12,4 +30,22 @@ dl {
 
 dd {
 	text-align: right;
+}
+
+
+table {
+	border-collapse: collapse;
+}
+
+thead {
+	text-align: left;
+}
+
+tr:not(tbody tr:last-child) {
+	border-bottom: 0.5px solid silver;
+}
+
+th,
+td {
+	padding: 0.5rem 1rem;
 }
