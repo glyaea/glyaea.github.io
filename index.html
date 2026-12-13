@@ -1,3 +1,5 @@
+---
+---
 <html>
 <head>
 	<meta name="google-site-verification" content="EPGlGhXYz2wH0TS85Axa5DudJiamSpuk19OuWwcjrCE" />
@@ -7,7 +9,14 @@
 </head>
 <body>
 
-<dl></dl>
+<dl>
+{% assign posts = site.pages | where: "dir", "/posts/" | sort: "name" | reverse %}
+{% for post in posts %}
+	{% assign date = post.name | remove: ".md" %}
+	<dt><a href="/?id={{ date }}">{{ post.title }}</a></dt>
+	<dd>{{ date }}</dd>
+{% endfor %}
+</dl>
 
 </body>
 </html>
